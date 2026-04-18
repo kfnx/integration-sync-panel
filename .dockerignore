@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+.vscode
+.playwright-mcp
+*.log
+.DS_Store
